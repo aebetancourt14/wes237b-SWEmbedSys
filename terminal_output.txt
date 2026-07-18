@@ -1,0 +1,1041 @@
+ubuntu@ubuntu:~$ neofetch
+            .-/+oossssoo+/-.               ubuntu@ubuntu
+        `:+ssssssssssssssssss+:`           -------------
+      -+ssssssssssssssssssyyssss+-         OS: Ubuntu 24.04.4 LTS aarch64
+    .ossssssssssssssssssdMMMNysssso.       Host: Qualcomm Technologies, Inc. Robotics RB3gen2 addons vision mezz platform
+   /ssssssssssshdmmNNmmyNMMMMhssssss/      Kernel: 6.8.0-1079-qcom
+  +ssssssssshmydMMMMMMMNddddyssssssss+     Uptime: 1 hour, 51 mins
+ /sssssssshNMMMyhhyyyyhmNMMMNhssssssss/    Packages: 825 (dpkg), 2 (snap)
+.ssssssssdMMMNhsssssssssshNMMMdssssssss.   Shell: bash 5.2.21
++sssshhhyNMMNyssssssssssssyNMMMysssssss+   Terminal: /dev/pts/2
+ossyNMMMNyMMhsssssssssssssshmmmhssssssso   CPU: (8) @ 1.958GHz
+ossyNMMMNyMMhsssssssssssssshmmmhssssssso   Memory: 550MiB / 5293MiB
++sssshhhyNMMNyssssssssssssyNMMMysssssss+
+.ssssssssdMMMNhsssssssssshNMMMdssssssss.
+ /sssssssshNMMMyhhyyyyhdNMMMNhssssssss/
+  +sssssssssdmydMMMMMMMMddddyssssssss+
+   /ssssssssssshdmNNNNmyNMMMMhssssss/
+    .ossssssssssssssssssdMMMNysssso.
+      -+sssssssssssssssssyyyssss+-
+        `:+ssssssssssssssssss+:`
+            .-/+oossssoo+/-.
+
+ubuntu@ubuntu:~$
+Microsoft Windows [Version 10.0.19045.7548]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Anthony_B>ssh-keygen -R ubuntu@192.168.0.32
+Host ubuntu@192.168.0.32 not found in C:\\Users\\Anthony_B/.ssh/known_hosts
+
+C:\Users\Anthony_B>ssh -l ubuntu@192.168.0.32
+usage: ssh [-46AaCfGgKkMNnqsTtVvXxYy] [-B bind_interface] [-b bind_address]
+           [-c cipher_spec] [-D [bind_address:]port] [-E log_file]
+           [-e escape_char] [-F configfile] [-I pkcs11] [-i identity_file]
+           [-J destination] [-L address] [-l login_name] [-m mac_spec]
+           [-O ctl_cmd] [-o option] [-P tag] [-p port] [-Q query_option]
+           [-R address] [-S ctl_path] [-W host:port] [-w local_tun[:remote_tun]]
+           destination [command [argument ...]]
+
+C:\Users\Anthony_B>ssh -l ubuntu 192.168.0.32
+The authenticity of host '192.168.0.32 (192.168.0.32)' can't be established.
+ED25519 key fingerprint is SHA256:bOE8HQFG15x7I7/2uh5LoulbL7UZXpGpZgDloCVvrKQ.
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yesa
+Please type 'yes', 'no' or the fingerprint: yes
+Warning: Permanently added '192.168.0.32' (ED25519) to the list of known hosts.
+ubuntu@192.168.0.32's password:
+Welcome to Ubuntu 24.04.4 LTS (GNU/Linux 6.8.0-1079-qcom aarch64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Sat Jul 18 00:15:21 UTC 2026
+
+  System load:            0.01
+  Usage of /:             2.9% of 113.68GB
+  Memory usage:           10%
+  Swap usage:             0%
+  Temperature:            47.3 C
+  Processes:              289
+  Users logged in:        1
+  IPv4 address for wlan0: 192.168.0.32
+  IPv6 address for wlan0: 2600:8801:e80b:a900::4fad
+  IPv6 address for wlan0: 2600:8801:e80b:a900:3990:84ca:9abf:cd0e
+  IPv6 address for wlan0: 2600:8801:e80b:a900:fb51:440a:44d8:d43b
+
+ * Strictly confined Kubernetes makes edge and IoT secure. Learn how MicroK8s
+   just raised the bar for easy, resilient and secure K8s cluster deployment.
+
+   https://ubuntu.com/engage/secure-kubernetes-at-the-edge
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+Last login: Sat Jul 18 00:05:16 2026 from 192.168.0.45
+ubuntu@ubuntu:~$ top
+top - 00:16:10 up  1:41,  2 users,  load average: 0.00, 0.00, 0.00
+Tasks: 284 total,   1 running, 283 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.1 sy,  0.0 ni, 99.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.1 st
+MiB Mem :   5294.0 total,   4118.3 free,    592.4 used,    720.0 buff/cache
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   4701.6 avail Mem
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   2853 ubuntu    20   0    9236   5356   3192 R   1.3   0.1   0:00.15 top
+   1434 root      20   0  335148  18308  15144 S   0.3   0.3   0:13.96 NetworkManager
+   1449 root      rt   0       0      0      0 S   0.3   0.0   0:01.33 sugov:7
+      1 root      20   0   24004  14848   9036 S   0.0   0.3   0:10.12 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.04 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_kthread
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_rude_kthread
+     15 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_trace_kthread
+     16 root      20   0       0      0      0 S   0.0   0.0   0:00.21 ksoftirqd/0
+     17 root      20   0       0      0      0 I   0.0   0.0   0:01.56 rcu_preempt
+     18 root      rt   0       0      0      0 S   0.0   0.0   0:00.08 migration/0
+     19 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/0
+     20 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0
+     21 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1
+     22 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/1
+     23 root      rt   0       0      0      0 S   0.0   0.0   0:00.07 migration/1
+     24 root      20   0       0      0      0 S   0.0   0.0   0:00.01 ksoftirqd/1
+     26 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/1:0H-events_highpri
+     27 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/2
+     28 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/2
+     29 root      rt   0       0      0      0 S   0.0   0.0   0:00.07 migration/2
+     30 root      20   0       0      0      0 S   0.0   0.0   0:00.01 ksoftirqd/2
+     33 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/3
+     34 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/3
+     35 root      rt   0       0      0      0 S   0.0   0.0   0:00.07 migration/3
+     36 root      20   0       0      0      0 S   0.0   0.0   0:00.01 ksoftirqd/3
+     38 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/3:0H-events_highpri
+ubuntu@ubuntu:~$ sudo apt intsall
+E: Invalid operation intsall
+ubuntu@ubuntu:~$ sudo apt update
+Hit:1 http://ports.ubuntu.com/ubuntu-ports noble InRelease
+Hit:2 http://ports.ubuntu.com/ubuntu-ports noble-updates InRelease
+Hit:3 https://ppa.launchpadcontent.net/ubuntu-qcom-iot/qcom-ppa/ubuntu noble InRelease
+Hit:4 http://ports.ubuntu.com/ubuntu-ports noble-backports InRelease
+Hit:5 http://ports.ubuntu.com/ubuntu-ports noble-security InRelease
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+All packages are up to date.
+ubuntu@ubuntu:~$ sudo apt upgrade
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+Calculating upgrade... Done
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+ubuntu@ubuntu:~$ sudo apt remove $(dpkg --get-selections docker.io docker-compose docker-compose-v2 docker-doc podman-docker containerd runc | cut -f1)
+dpkg: no packages found matching docker.io
+dpkg: no packages found matching docker-compose
+dpkg: no packages found matching docker-compose-v2
+dpkg: no packages found matching docker-doc
+dpkg: no packages found matching podman-docker
+dpkg: no packages found matching containerd
+dpkg: no packages found matching runc
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+ubuntu@ubuntu:~$ sudo apt update
+Hit:1 https://ppa.launchpadcontent.net/ubuntu-qcom-iot/qcom-ppa/ubuntu noble InRelease
+Hit:2 http://ports.ubuntu.com/ubuntu-ports noble InRelease
+Hit:3 http://ports.ubuntu.com/ubuntu-ports noble-updates InRelease
+Hit:4 http://ports.ubuntu.com/ubuntu-ports noble-backports InRelease
+Hit:5 http://ports.ubuntu.com/ubuntu-ports noble-security InRelease
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+All packages are up to date.
+ubuntu@ubuntu:~$ sudo apt install ca-certificates curl
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+ca-certificates is already the newest version (20260601~24.04.1).
+curl is already the newest version (8.5.0-2ubuntu10.11).
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+ubuntu@ubuntu:~$ sudo install -m 0755 -d /etc/apt/keyrings
+ubuntu@ubuntu:~$ sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+ubuntu@ubuntu:~$ sudo chmod a+r /etc/apt/keyrings/docker.asc
+ubuntu@ubuntu:~$ sudo tee /etc/apt/sources.list.d/docker.sources <<EOF
+> Types: deb
+> URIs: https://download.docker.com/linux/ubuntu
+> Suites: $(. /etc/os-release && echo "${UBUNTU_CODENAME:-$VERSION_CODENAME}")
+> Components: stable
+> Architectures: $(dpkg --print-architecture)
+> Signed-By: /etc/apt/keyrings/docker.asc
+> EOF
+Types: deb
+URIs: https://download.docker.com/linux/ubuntu
+Suites: noble
+Components: stable
+Architectures: arm64
+Signed-By: /etc/apt/keyrings/docker.asc
+ubuntu@ubuntu:~$ sudo apt update
+Get:1 https://download.docker.com/linux/ubuntu noble InRelease [48.5 kB]
+Get:2 https://download.docker.com/linux/ubuntu noble/stable arm64 Packages [58.8 kB]
+Hit:3 http://ports.ubuntu.com/ubuntu-ports noble InRelease
+Hit:4 http://ports.ubuntu.com/ubuntu-ports noble-updates InRelease
+Hit:5 http://ports.ubuntu.com/ubuntu-ports noble-backports InRelease
+Hit:6 http://ports.ubuntu.com/ubuntu-ports noble-security InRelease
+Hit:7 https://ppa.launchpadcontent.net/ubuntu-qcom-iot/qcom-ppa/ubuntu noble InRelease
+Fetched 107 kB in 2s (69.1 kB/s)
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+All packages are up to date.
+ubuntu@ubuntu:~$ sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following additional packages will be installed:
+  docker-ce-rootless-extras pigz
+Suggested packages:
+  cgroupfs-mount | cgroup-lite docker-model-plugin
+The following NEW packages will be installed:
+  containerd.io docker-buildx-plugin docker-ce docker-ce-cli docker-ce-rootless-extras docker-compose-plugin pigz
+0 upgraded, 7 newly installed, 0 to remove and 0 not upgraded.
+Need to get 86.2 MB of archives.
+After this operation, 357 MB of additional disk space will be used.
+Do you want to continue? [Y/n] y
+Get:1 https://download.docker.com/linux/ubuntu noble/stable arm64 containerd.io arm64 2.2.6-1~ubuntu.24.04~noble [20.2 MB]
+Get:2 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 pigz arm64 2.8-1 [60.7 kB]
+Get:3 https://download.docker.com/linux/ubuntu noble/stable arm64 docker-ce-cli arm64 5:29.6.2-1~ubuntu.24.04~noble [15.2 MB]
+Get:4 https://download.docker.com/linux/ubuntu noble/stable arm64 docker-ce arm64 5:29.6.2-1~ubuntu.24.04~noble [19.9 MB]
+Get:5 https://download.docker.com/linux/ubuntu noble/stable arm64 docker-buildx-plugin arm64 0.35.0-1~ubuntu.24.04~noble [14.8 MB]
+Get:6 https://download.docker.com/linux/ubuntu noble/stable arm64 docker-ce-rootless-extras arm64 5:29.6.2-1~ubuntu.24.04~noble [9120 kB]
+Get:7 https://download.docker.com/linux/ubuntu noble/stable arm64 docker-compose-plugin arm64 5.3.1-1~ubuntu.24.04~noble [6901 kB]
+Fetched 86.2 MB in 6s (15.1 MB/s)
+Selecting previously unselected package containerd.io.
+(Reading database ... 64628 files and directories currently installed.)
+Preparing to unpack .../0-containerd.io_2.2.6-1~ubuntu.24.04~noble_arm64.deb ...
+Unpacking containerd.io (2.2.6-1~ubuntu.24.04~noble) ...
+Selecting previously unselected package docker-ce-cli.
+Preparing to unpack .../1-docker-ce-cli_5%3a29.6.2-1~ubuntu.24.04~noble_arm64.deb ...
+Unpacking docker-ce-cli (5:29.6.2-1~ubuntu.24.04~noble) ...
+Selecting previously unselected package docker-ce.
+Preparing to unpack .../2-docker-ce_5%3a29.6.2-1~ubuntu.24.04~noble_arm64.deb ...
+Unpacking docker-ce (5:29.6.2-1~ubuntu.24.04~noble) ...
+Selecting previously unselected package pigz.
+Preparing to unpack .../3-pigz_2.8-1_arm64.deb ...
+Unpacking pigz (2.8-1) ...
+Selecting previously unselected package docker-buildx-plugin.
+Preparing to unpack .../4-docker-buildx-plugin_0.35.0-1~ubuntu.24.04~noble_arm64.deb ...
+Unpacking docker-buildx-plugin (0.35.0-1~ubuntu.24.04~noble) ...
+Selecting previously unselected package docker-ce-rootless-extras.
+Preparing to unpack .../5-docker-ce-rootless-extras_5%3a29.6.2-1~ubuntu.24.04~noble_arm64.deb ...
+Unpacking docker-ce-rootless-extras (5:29.6.2-1~ubuntu.24.04~noble) ...
+Selecting previously unselected package docker-compose-plugin.
+Preparing to unpack .../6-docker-compose-plugin_5.3.1-1~ubuntu.24.04~noble_arm64.deb ...
+Unpacking docker-compose-plugin (5.3.1-1~ubuntu.24.04~noble) ...
+Setting up docker-buildx-plugin (0.35.0-1~ubuntu.24.04~noble) ...
+Setting up containerd.io (2.2.6-1~ubuntu.24.04~noble) ...
+Created symlink /etc/systemd/system/multi-user.target.wants/containerd.service → /usr/lib/systemd/system/containerd.service.
+Setting up docker-compose-plugin (5.3.1-1~ubuntu.24.04~noble) ...
+Setting up docker-ce-cli (5:29.6.2-1~ubuntu.24.04~noble) ...
+Setting up pigz (2.8-1) ...
+Setting up docker-ce-rootless-extras (5:29.6.2-1~ubuntu.24.04~noble) ...
+Setting up docker-ce (5:29.6.2-1~ubuntu.24.04~noble) ...
+Created symlink /etc/systemd/system/multi-user.target.wants/docker.service → /usr/lib/systemd/system/docker.service.
+Created symlink /etc/systemd/system/sockets.target.wants/docker.socket → /usr/lib/systemd/system/docker.socket.
+Processing triggers for man-db (2.12.0-4build2) ...
+Scanning processes...
+Scanning linux images...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+ubuntu@ubuntu:~$ sudo systemctl status docker
+● docker.service - Docker Application Container Engine
+     Loaded: loaded (/usr/lib/systemd/system/docker.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-07-18 00:20:49 UTC; 19s ago
+TriggeredBy: ● docker.socket
+       Docs: https://docs.docker.com
+   Main PID: 4337 (dockerd)
+      Tasks: 14
+     Memory: 32.1M (peak: 33.2M)
+        CPU: 1.043s
+     CGroup: /system.slice/docker.service
+             └─4337 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+
+Jul 18 00:20:48 ubuntu dockerd[4337]: time="2026-07-18T00:20:48.107515461Z" level=info msg="Restoring containers: start."
+Jul 18 00:20:48 ubuntu dockerd[4337]: time="2026-07-18T00:20:48.161990968Z" level=info msg="Deleting nftables IPv4 rules" error="running nft: /dev/stdin:1:1>
+Jul 18 00:20:48 ubuntu dockerd[4337]: time="2026-07-18T00:20:48.183851719Z" level=info msg="Deleting nftables IPv6 rules" error="running nft: /dev/stdin:1:1>
+Jul 18 00:20:48 ubuntu dockerd[4337]: time="2026-07-18T00:20:48.756517191Z" level=info msg="Loading containers: done."
+Jul 18 00:20:48 ubuntu dockerd[4337]: time="2026-07-18T00:20:48.779419089Z" level=info msg="Docker daemon" commit=3d80467 containerd-snapshotter=true storag>
+Jul 18 00:20:48 ubuntu dockerd[4337]: time="2026-07-18T00:20:48.779901618Z" level=info msg="Initializing buildkit"
+Jul 18 00:20:49 ubuntu dockerd[4337]: time="2026-07-18T00:20:49.080548444Z" level=info msg="Completed buildkit initialization"
+Jul 18 00:20:49 ubuntu dockerd[4337]: time="2026-07-18T00:20:49.098481210Z" level=info msg="Daemon has completed initialization"
+Jul 18 00:20:49 ubuntu dockerd[4337]: time="2026-07-18T00:20:49.098669535Z" level=info msg="API listen on /run/docker.sock"
+Jul 18 00:20:49 ubuntu systemd[1]: Started docker.service - Docker Application Container Engine.
+...skipping...
+● docker.service - Docker Application Container Engine
+     Loaded: loaded (/usr/lib/systemd/system/docker.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-07-18 00:20:49 UTC; 19s ago
+TriggeredBy: ● docker.socket
+       Docs: https://docs.docker.com
+   Main PID: 4337 (dockerd)
+      Tasks: 14
+     Memory: 32.1M (peak: 33.2M)
+        CPU: 1.043s
+     CGroup: /system.slice/docker.service
+             └─4337 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+
+Jul 18 00:20:48 ubuntu dockerd[4337]: time="2026-07-18T00:20:48.107515461Z" level=info msg="Restoring containers: start."
+Jul 18 00:20:48 ubuntu dockerd[4337]: time="2026-07-18T00:20:48.161990968Z" level=info msg="Deleting nftables IPv4 rules" error="running nft: /dev/stdin:1:1>
+Jul 18 00:20:48 ubuntu dockerd[4337]: time="2026-07-18T00:20:48.183851719Z" level=info msg="Deleting nftables IPv6 rules" error="running nft: /dev/stdin:1:1>
+Jul 18 00:20:48 ubuntu dockerd[4337]: time="2026-07-18T00:20:48.756517191Z" level=info msg="Loading containers: done."
+Jul 18 00:20:48 ubuntu dockerd[4337]: time="2026-07-18T00:20:48.779419089Z" level=info msg="Docker daemon" commit=3d80467 containerd-snapshotter=true storag>
+Jul 18 00:20:48 ubuntu dockerd[4337]: time="2026-07-18T00:20:48.779901618Z" level=info msg="Initializing buildkit"
+Jul 18 00:20:49 ubuntu dockerd[4337]: time="2026-07-18T00:20:49.080548444Z" level=info msg="Completed buildkit initialization"
+Jul 18 00:20:49 ubuntu dockerd[4337]: time="2026-07-18T00:20:49.098481210Z" level=info msg="Daemon has completed initialization"
+Jul 18 00:20:49 ubuntu dockerd[4337]: time="2026-07-18T00:20:49.098669535Z" level=info msg="API listen on /run/docker.sock"
+Jul 18 00:20:49 ubuntu systemd[1]: Started docker.service - Docker Application Container Engine.
+~
+~
+~
+~
+~
+~
+~
+
+ubuntu@ubuntu:~$ sudo docker run hello-world
+Unable to find image 'hello-world:latest' locally
+latest: Pulling from library/hello-world
+58dee6a49ef1: Pull complete
+c3bdf82c34d1: Download complete
+Digest: sha256:c3cbe1cc1aa588a64951ac6286e0df7b27fe2e6324b1001c619bb358770c0178
+Status: Downloaded newer image for hello-world:latest
+
+Hello from Docker!
+This message shows that your installation appears to be working correctly.
+
+To generate this message, Docker took the following steps:
+ 1. The Docker client contacted the Docker daemon.
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.
+    (arm64v8)
+ 3. The Docker daemon created a new container from that image which runs the
+    executable that produces the output you are currently reading.
+ 4. The Docker daemon streamed that output to the Docker client, which sent it
+    to your terminal.
+
+To try something more ambitious, you can run an Ubuntu container with:
+ $ docker run -it ubuntu bash
+
+Share images, automate workflows, and more with a free Docker ID:
+ https://hub.docker.com/
+
+For more examples and ideas, visit:
+ https://docs.docker.com/get-started/
+
+ubuntu@ubuntu:~$ sudo docker run hello-world
+
+Hello from Docker!
+This message shows that your installation appears to be working correctly.
+
+To generate this message, Docker took the following steps:
+ 1. The Docker client contacted the Docker daemon.
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.
+    (arm64v8)
+ 3. The Docker daemon created a new container from that image which runs the
+    executable that produces the output you are currently reading.
+ 4. The Docker daemon streamed that output to the Docker client, which sent it
+    to your terminal.
+
+To try something more ambitious, you can run an Ubuntu container with:
+ $ docker run -it ubuntu bash
+
+Share images, automate workflows, and more with a free Docker ID:
+ https://hub.docker.com/
+
+For more examples and ideas, visit:
+ https://docs.docker.com/get-started/
+
+ubuntu@ubuntu:~$ubuntu@ubuntu:~$ sudo apt install ca-certificates curl
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+ca-certificates is already the newest version (20260601~24.04.1).
+curl is already the newest version (8.5.0-2ubuntu10.11).
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+ubuntu@ubuntu:~$ sudo apt update
+Hit:1 https://download.docker.com/linux/ubuntu noble InRelease
+Hit:2 https://ppa.launchpadcontent.net/ubuntu-qcom-iot/qcom-ppa/ubuntu noble InRelease
+Hit:3 http://ports.ubuntu.com/ubuntu-ports noble InRelease
+Hit:4 http://ports.ubuntu.com/ubuntu-ports noble-updates InRelease
+Hit:5 http://ports.ubuntu.com/ubuntu-ports noble-backports InRelease
+Hit:6 http://ports.ubuntu.com/ubuntu-ports noble-security InRelease
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+All packages are up to date.
+ubuntu@ubuntu:~$ ls
+ assignment-1.zip
+'download?id=10zmi_SPikHDzaM_I8AAJ0BidLTxoBaZ_&export=download&authuser=0&confirm=t&uuid=e296b53a-0c40-4510-9d12-5dbe60f42ca3&at=ABswASbW9BgOzhJzNlYBu8JMFx_R:1783810180764'
+ubuntu@ubuntu:~$ ls -all
+total 93360
+drwxr-x--- 6 ubuntu ubuntu     4096 Jul 18 00:33  .
+drwxr-xr-x 3 root   root       4096 Jun  5 15:36  ..
+-rw------- 1 ubuntu ubuntu     1348 Jul 18 00:15  .bash_history
+-rw-r--r-- 1 ubuntu ubuntu      220 Mar 31  2024  .bash_logout
+-rw-r--r-- 1 ubuntu ubuntu     3771 Mar 31  2024  .bashrc
+drwx------ 2 ubuntu ubuntu     4096 Jun  5 15:38  .cache
+drwx------ 5 ubuntu ubuntu     4096 Jul 18 00:26  .config
+drwx------ 3 ubuntu ubuntu     4096 Jun  5 15:38  .local
+-rw-r--r-- 1 ubuntu ubuntu      807 Mar 31  2024  .profile
+drwx------ 2 ubuntu ubuntu     4096 Jun  5 15:36  .ssh
+-rw-r--r-- 1 ubuntu ubuntu        0 Jun  5 15:43  .sudo_as_admin_successful
+-rw-rw-r-- 1 ubuntu ubuntu 47777092 Jul 18 00:33  assignment-1.zip
+-rw-rw-r-- 1 ubuntu ubuntu 47777092 Jul 11 22:10 'download?id=10zmi_SPikHDzaM_I8AAJ0BidLTxoBaZ_&export=download&authuser=0&confirm=t&uuid=e296b53a-0c40-4510-9d12-5dbe60f42ca3&at=ABswASbW9BgOzhJzNlYBu8JMFx_R:1783810180764'
+ubuntu@ubuntu:~$ sudo apt install  unzip
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+Suggested packages:
+  zip
+The following NEW packages will be installed:
+  unzip
+0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.
+Need to get 171 kB of archives.
+After this operation, 503 kB of additional disk space will be used.
+Get:1 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 unzip arm64 6.0-28ubuntu4.1 [171 kB]
+Fetched 171 kB in 17s (9798 B/s)
+Selecting previously unselected package unzip.
+(Reading database ... 68627 files and directories currently installed.)
+Preparing to unpack .../unzip_6.0-28ubuntu4.1_arm64.deb ...
+Unpacking unzip (6.0-28ubuntu4.1) ...
+Setting up unzip (6.0-28ubuntu4.1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Scanning processes...
+Scanning linux images...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+ubuntu@ubuntu:~$ unzip assignment-1.zip
+Archive:  assignment-1.zip
+   creating: assignment-1/
+  inflating: assignment-1/.gitmodules
+  inflating: assignment-1/README.md
+   creating: assignment-1/helper_lib/
+ extracting: assignment-1/helper_lib/.git
+  inflating: assignment-1/helper_lib/.gitignore
+  inflating: assignment-1/helper_lib/Makefile
+  inflating: assignment-1/helper_lib/device.c
+  inflating: assignment-1/helper_lib/device.h
+  inflating: assignment-1/helper_lib/img.c
+  inflating: assignment-1/helper_lib/img.h
+  inflating: assignment-1/helper_lib/kernel.c
+  inflating: assignment-1/helper_lib/kernel.h
+  inflating: assignment-1/helper_lib/matrix.c
+  inflating: assignment-1/helper_lib/matrix.h
+   creating: assignment-1/homework/
+   creating: assignment-1/homework/huffman/
+  inflating: assignment-1/homework/huffman/.gitignore
+   creating: assignment-1/homework/huffman/.vscode/
+  inflating: assignment-1/homework/huffman/.vscode/extensions.json
+  inflating: assignment-1/homework/huffman/.vscode/launch.json
+  inflating: assignment-1/homework/huffman/.vscode/tasks.json
+  inflating: assignment-1/homework/huffman/Makefile
+   creating: assignment-1/homework/huffman/include/
+  inflating: assignment-1/homework/huffman/include/huffman.h
+  inflating: assignment-1/homework/huffman/include/main.h
+  inflating: assignment-1/homework/huffman/input.txt
+   creating: assignment-1/homework/huffman/objs/
+ extracting: assignment-1/homework/huffman/objs/.gitignore
+   creating: assignment-1/homework/huffman/src/
+  inflating: assignment-1/homework/huffman/src/huffman.cpp
+  inflating: assignment-1/homework/huffman/src/main.cpp
+   creating: assignment-1/homework/vector_add/
+  inflating: assignment-1/homework/vector_add/.gitignore
+   creating: assignment-1/homework/vector_add/Dataset/
+   creating: assignment-1/homework/vector_add/Dataset/0/
+ extracting: assignment-1/homework/vector_add/Dataset/0/input0.raw
+ extracting: assignment-1/homework/vector_add/Dataset/0/input1.raw
+ extracting: assignment-1/homework/vector_add/Dataset/0/input2.raw
+ extracting: assignment-1/homework/vector_add/Dataset/0/input3.raw
+ extracting: assignment-1/homework/vector_add/Dataset/0/output.raw
+   creating: assignment-1/homework/vector_add/Dataset/1/
+ extracting: assignment-1/homework/vector_add/Dataset/1/input0.raw
+ extracting: assignment-1/homework/vector_add/Dataset/1/input1.raw
+ extracting: assignment-1/homework/vector_add/Dataset/1/input2.raw
+ extracting: assignment-1/homework/vector_add/Dataset/1/input3.raw
+ extracting: assignment-1/homework/vector_add/Dataset/1/output.raw
+   creating: assignment-1/homework/vector_add/Dataset/2/
+  inflating: assignment-1/homework/vector_add/Dataset/2/input0.raw
+  inflating: assignment-1/homework/vector_add/Dataset/2/input1.raw
+  inflating: assignment-1/homework/vector_add/Dataset/2/input2.raw
+  inflating: assignment-1/homework/vector_add/Dataset/2/input3.raw
+  inflating: assignment-1/homework/vector_add/Dataset/2/output.raw
+   creating: assignment-1/homework/vector_add/Dataset/3/
+  inflating: assignment-1/homework/vector_add/Dataset/3/input0.raw
+  inflating: assignment-1/homework/vector_add/Dataset/3/input1.raw
+  inflating: assignment-1/homework/vector_add/Dataset/3/input2.raw
+  inflating: assignment-1/homework/vector_add/Dataset/3/input3.raw
+  inflating: assignment-1/homework/vector_add/Dataset/3/output.raw
+   creating: assignment-1/homework/vector_add/Dataset/4/
+  inflating: assignment-1/homework/vector_add/Dataset/4/input0.raw
+  inflating: assignment-1/homework/vector_add/Dataset/4/input1.raw
+  inflating: assignment-1/homework/vector_add/Dataset/4/input2.raw
+  inflating: assignment-1/homework/vector_add/Dataset/4/input3.raw
+  inflating: assignment-1/homework/vector_add/Dataset/4/output.raw
+   creating: assignment-1/homework/vector_add/Dataset/5/
+  inflating: assignment-1/homework/vector_add/Dataset/5/input0.raw
+  inflating: assignment-1/homework/vector_add/Dataset/5/input1.raw
+  inflating: assignment-1/homework/vector_add/Dataset/5/input2.raw
+  inflating: assignment-1/homework/vector_add/Dataset/5/input3.raw
+  inflating: assignment-1/homework/vector_add/Dataset/5/output.raw
+   creating: assignment-1/homework/vector_add/Dataset/6/
+  inflating: assignment-1/homework/vector_add/Dataset/6/input0.raw
+  inflating: assignment-1/homework/vector_add/Dataset/6/input1.raw
+  inflating: assignment-1/homework/vector_add/Dataset/6/input2.raw
+  inflating: assignment-1/homework/vector_add/Dataset/6/input3.raw
+  inflating: assignment-1/homework/vector_add/Dataset/6/output.raw
+   creating: assignment-1/homework/vector_add/Dataset/7/
+  inflating: assignment-1/homework/vector_add/Dataset/7/input0.raw
+  inflating: assignment-1/homework/vector_add/Dataset/7/input1.raw
+  inflating: assignment-1/homework/vector_add/Dataset/7/input2.raw
+  inflating: assignment-1/homework/vector_add/Dataset/7/input3.raw
+  inflating: assignment-1/homework/vector_add/Dataset/7/output.raw
+   creating: assignment-1/homework/vector_add/Dataset/8/
+  inflating: assignment-1/homework/vector_add/Dataset/8/input0.raw
+  inflating: assignment-1/homework/vector_add/Dataset/8/input1.raw
+  inflating: assignment-1/homework/vector_add/Dataset/8/input2.raw
+  inflating: assignment-1/homework/vector_add/Dataset/8/input3.raw
+  inflating: assignment-1/homework/vector_add/Dataset/8/output.raw
+   creating: assignment-1/homework/vector_add/Dataset/9/
+  inflating: assignment-1/homework/vector_add/Dataset/9/input0.raw
+  inflating: assignment-1/homework/vector_add/Dataset/9/input1.raw
+  inflating: assignment-1/homework/vector_add/Dataset/9/input2.raw
+  inflating: assignment-1/homework/vector_add/Dataset/9/input3.raw
+  inflating: assignment-1/homework/vector_add/Dataset/9/output.raw
+  inflating: assignment-1/homework/vector_add/Dataset/dataset_generator.py
+  inflating: assignment-1/homework/vector_add/Makefile
+  inflating: assignment-1/homework/vector_add/README.rst
+  inflating: assignment-1/homework/vector_add/main.c
+  inflating: assignment-1/homework/vector_add/vector_add_2.cl
+  inflating: assignment-1/homework/vector_add/vector_add_4.cl
+   creating: assignment-1/lab/
+   creating: assignment-1/lab/.image/
+  inflating: assignment-1/lab/.image/lightingnoshadow.gif
+  inflating: assignment-1/lab/.image/memory_model.jpg
+  inflating: assignment-1/lab/.image/multithreadedCPUkernel.png
+  inflating: assignment-1/lab/.image/multithreadedGPUKernel.png
+  inflating: assignment-1/lab/.image/raytracerimage2.png
+  inflating: assignment-1/lab/.image/singlethreadedsequential.png
+  inflating: assignment-1/lab/README.rst
+   creating: assignment-1/lab/device_query/
+ extracting: assignment-1/lab/device_query/.gitignore
+  inflating: assignment-1/lab/device_query/Makefile
+  inflating: assignment-1/lab/device_query/README.md
+  inflating: assignment-1/lab/device_query/main.c
+  inflating: assignment-1/lab/device_query/memory_model.jpg
+   creating: assignment-1/lab/raytracer_parallel/
+ extracting: assignment-1/lab/raytracer_parallel/.gitignore
+  inflating: assignment-1/lab/raytracer_parallel/Makefile
+  inflating: assignment-1/lab/raytracer_parallel/core
+  inflating: assignment-1/lab/raytracer_parallel/kernel.cl
+   creating: assignment-1/lab/raytracer_parallel/lib/
+  inflating: assignment-1/lab/raytracer_parallel/lib/float3.h
+   creating: assignment-1/lab/raytracer_parallel/lib/geometry/
+  inflating: assignment-1/lab/raytracer_parallel/lib/geometry/Light.c
+  inflating: assignment-1/lab/raytracer_parallel/lib/geometry/Light.h
+  inflating: assignment-1/lab/raytracer_parallel/lib/geometry/Sphere.c
+  inflating: assignment-1/lab/raytracer_parallel/lib/geometry/Sphere.h
+  inflating: assignment-1/lab/raytracer_parallel/lib/geometry/ray.h
+  inflating: assignment-1/lab/raytracer_parallel/lib/stb_image_write.h
+  inflating: assignment-1/lab/raytracer_parallel/lib/vec_ops.c
+  inflating: assignment-1/lab/raytracer_parallel/lib/vec_ops.h
+  inflating: assignment-1/lab/raytracer_parallel/main.c
+   creating: assignment-1/lab/raytracer_sequential/
+ extracting: assignment-1/lab/raytracer_sequential/.gitignore
+  inflating: assignment-1/lab/raytracer_sequential/Makefile
+   creating: assignment-1/lab/raytracer_sequential/lib/
+  inflating: assignment-1/lab/raytracer_sequential/lib/float3.h
+   creating: assignment-1/lab/raytracer_sequential/lib/geometry/
+  inflating: assignment-1/lab/raytracer_sequential/lib/geometry/Light.c
+  inflating: assignment-1/lab/raytracer_sequential/lib/geometry/Light.h
+  inflating: assignment-1/lab/raytracer_sequential/lib/geometry/Sphere.c
+  inflating: assignment-1/lab/raytracer_sequential/lib/geometry/Sphere.h
+  inflating: assignment-1/lab/raytracer_sequential/lib/geometry/ray.h
+  inflating: assignment-1/lab/raytracer_sequential/lib/stb_image_write.h
+  inflating: assignment-1/lab/raytracer_sequential/lib/vec_ops.c
+  inflating: assignment-1/lab/raytracer_sequential/lib/vec_ops.h
+  inflating: assignment-1/lab/raytracer_sequential/main.c
+  inflating: assignment-1/.gitignore
+   creating: assignment-1/.devcontainer/
+   creating: assignment-1/.devcontainer/cpu-amd64/
+  inflating: assignment-1/.devcontainer/cpu-amd64/devcontainer.json
+   creating: assignment-1/.devcontainer/cpu-arm64/
+  inflating: assignment-1/.devcontainer/cpu-arm64/devcontainer.json
+   creating: assignment-1/.devcontainer/nvidia/
+  inflating: assignment-1/.devcontainer/nvidia/devcontainer.json
+   creating: assignment-1/.devcontainer/qualcomm/
+  inflating: assignment-1/.devcontainer/qualcomm/devcontainer.json
+ubuntu@ubuntu:~$ adb shell "ip addr show wlan0"
+Command 'adb' not found, but can be installed with:
+sudo apt install adb
+ubuntu@ubuntu:~$ exit
+logout
+Connection to 192.168.0.32 closed.
+
+C:\Users\Anthony_B>ping 192.168.1.32
+
+Pinging 192.168.1.32 with 32 bytes of data:
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.32:
+    Packets: Sent = 2, Received = 0, Lost = 2 (100% loss),
+Control-C
+^C
+C:\Users\Anthony_B>ping 192.168.1.32 -t
+
+Pinging 192.168.1.32 with 32 bytes of data:
+Request timed out.
+
+Ping statistics for 192.168.1.32:
+    Packets: Sent = 1, Received = 0, Lost = 1 (100% loss),
+Control-C
+^C
+C:\Users\Anthony_B>ping 192.168.0.32
+
+Pinging 192.168.0.32 with 32 bytes of data:
+Reply from 192.168.0.32: bytes=32 time=116ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=28ms TTL=64
+
+Ping statistics for 192.168.0.32:
+    Packets: Sent = 2, Received = 2, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 28ms, Maximum = 116ms, Average = 72ms
+Control-C
+^C
+C:\Users\Anthony_B>ping 192.168.0.32 -t
+
+Pinging 192.168.0.32 with 32 bytes of data:
+Reply from 192.168.0.32: bytes=32 time=194ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=112ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=206ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=220ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=222ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=127ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=39ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=146ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=89ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=92ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=186ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=90ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=97ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=107ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=212ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=218ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=226ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=31ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=10ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=99ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=36ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=86ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=87ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=105ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=118ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=31ms TTL=64
+Reply from 192.168.0.32: bytes=32 time=46ms TTL=64
+
+Ping statistics for 192.168.0.32:
+    Packets: Sent = 27, Received = 27, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 10ms, Maximum = 226ms, Average = 119ms
+Control-C
+^C
+C:\Users\Anthony_B>ssh -l ubuntu 192.168.0.32
+ubuntu@192.168.0.32's password:
+Welcome to Ubuntu 24.04.4 LTS (GNU/Linux 6.8.0-1079-qcom aarch64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Sat Jul 18 01:04:44 UTC 2026
+
+  System load:            0.02
+  Usage of /:             3.5% of 113.68GB
+  Memory usage:           12%
+  Swap usage:             0%
+  Temperature:            45.7 C
+  Processes:              286
+  Users logged in:        1
+  IPv4 address for wlan0: 192.168.0.32
+  IPv6 address for wlan0: 2600:8801:e80b:a900::4fad
+  IPv6 address for wlan0: 2600:8801:e80b:a900:3990:84ca:9abf:cd0e
+  IPv6 address for wlan0: 2600:8801:e80b:a900:fb51:440a:44d8:d43b
+
+ * Strictly confined Kubernetes makes edge and IoT secure. Learn how MicroK8s
+   just raised the bar for easy, resilient and secure K8s cluster deployment.
+
+   https://ubuntu.com/engage/secure-kubernetes-at-the-edge
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+7 additional security updates can be applied with ESM Apps.
+Learn more about enabling ESM Apps service at https://ubuntu.com/esm
+
+
+Last login: Sat Jul 18 00:15:21 2026 from 192.168.0.45
+ubuntu@ubuntu:~$ ^C
+ubuntu@ubuntu:~$ exit
+logout
+Connection to 192.168.0.32 closed.
+
+C:\Users\Anthony_B>ssh -l ubuntu 192.168.0.32
+ubuntu@192.168.0.32's password:
+Welcome to Ubuntu 24.04.4 LTS (GNU/Linux 6.8.0-1079-qcom aarch64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Sat Jul 18 01:14:27 UTC 2026
+
+  System load:            0.12
+  Usage of /:             4.0% of 113.68GB
+  Memory usage:           16%
+  Swap usage:             0%
+  Temperature:            47.3 C
+  Processes:              298
+  Users logged in:        1
+  IPv4 address for wlan0: 192.168.0.32
+  IPv6 address for wlan0: 2600:8801:e80b:a900::4fad
+  IPv6 address for wlan0: 2600:8801:e80b:a900:3990:84ca:9abf:cd0e
+  IPv6 address for wlan0: 2600:8801:e80b:a900:fb51:440a:44d8:d43b
+
+ * Strictly confined Kubernetes makes edge and IoT secure. Learn how MicroK8s
+   just raised the bar for easy, resilient and secure K8s cluster deployment.
+
+   https://ubuntu.com/engage/secure-kubernetes-at-the-edge
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+7 additional security updates can be applied with ESM Apps.
+Learn more about enabling ESM Apps service at https://ubuntu.com/esm
+
+
+Last login: Sat Jul 18 01:04:44 2026 from 192.168.0.45
+ubuntu@ubuntu:~$ sudo usermod: -aG docker ubuntu
+sudo: usermod:: command not found
+ubuntu@ubuntu:~$ sudo usermod -aG docker ubuntu
+ubuntu@ubuntu:~$ sudo zstd -d -k /lib/firmware/qcom/a660_sqe.fw.zst  -o /lib/firmware/a660_sqe.fw
+sudo zstd -d -k /lib/firmware/qcom/a660_gmu.bin.zst -o /lib/firmware/a660_gmu.bin
+sudo zstd -d -k /usr/lib/firmware/qcom/qcm6490/a660_zap.mbn.zst -o /lib/firmware/a660_zap.mbn
+/lib/firmware/qcom/a660_sqe.fw.zst: 43292 bytes
+ubuntu@ubuntu:~$
+ubuntu@ubuntu:~$ sudo apt install clinfo
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following NEW packages will be installed:
+  clinfo
+0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.
+Need to get 55.7 kB of archives.
+After this operation, 238 kB of additional disk space will be used.
+Get:1 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 clinfo arm64 3.0.23.01.25-1build1 [55.7 kB]
+Fetched 55.7 kB in 1s (67.6 kB/s)
+Selecting previously unselected package clinfo.
+(Reading database ... 68645 files and directories currently installed.)
+Preparing to unpack .../clinfo_3.0.23.01.25-1build1_arm64.deb ...
+Unpacking clinfo (3.0.23.01.25-1build1) ...
+Setting up clinfo (3.0.23.01.25-1build1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Scanning processes...
+Scanning linux images...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+ubuntu@ubuntu:~$ clinfo -l
+clinfo: /lib/aarch64-linux-gnu/libOpenCL.so.1: no version information available (required by clinfo)
+Platform #0: QUALCOMM Snapdragon(TM)
+ `-- Device #0: QUALCOMM Adreno(TM) 643
+ubuntu@ubuntu:~$ clinfo
+clinfo: /lib/aarch64-linux-gnu/libOpenCL.so.1: no version information available (required by clinfo)
+Number of platforms                               1
+  Platform Name                                   QUALCOMM Snapdragon(TM)
+  Platform Vendor                                 QUALCOMM
+  Platform Version                                OpenCL 3.0 QUALCOMM build: 0855.3
+  Platform Profile                                FULL_PROFILE
+  Platform Extensions                             cl_khr_icd cl_img_egl_image cl_khr_3d_image_writes cl_khr_byte_addressable_store cl_khr_depth_images cl_khr_egl_event cl_khr_egl_image cl_khr_fp16 cl_khr_gl_sharing cl_khr_global_int32_base_atomics cl_khr_global_int32_extended_atomics cl_khr_image2d_from_buffer cl_khr_local_int32_base_atomics cl_khr_local_int32_extended_atomics cl_khr_mipmap_image cl_khr_srgb_image_writes cl_khr_subgroups cl_qcom_accelerated_image_ops cl_qcom_compressed_image cl_qcom_compressed_yuv_image_read cl_qcom_create_buffer_from_image cl_qcom_dot_product8 cl_qcom_ext_host_ptr cl_qcom_ext_host_ptr_iocoherent cl_qcom_extended_query_image_info cl_qcom_extract_image_plane cl_qcom_dmabuf_host_ptr cl_qcom_other_image cl_qcom_perf_hint cl_qcom_priority_hint cl_qcom_protected_context cl_qcom_recordable_queues cl_qcom_reqd_sub_group_size cl_qcom_subgroup_shuffle cl_qcom_vector_image_ops
+  Platform Extensions with Version                cl_khr_icd                                                       0xc00000 (3.0.0)
+                                                  cl_img_egl_image                                                 0x400000 (1.0.0)
+                                                  cl_khr_3d_image_writes                                           0x400000 (1.0.0)
+                                                  cl_khr_byte_addressable_store                                    0x400000 (1.0.0)
+                                                  cl_khr_depth_images                                              0x400000 (1.0.0)
+                                                  cl_khr_egl_event                                                 0x400000 (1.0.0)
+                                                  cl_khr_egl_image                                                 0x400000 (1.0.0)
+                                                  cl_khr_fp16                                                      0x400000 (1.0.0)
+                                                  cl_khr_gl_sharing                                                0x400000 (1.0.0)
+                                                  cl_khr_global_int32_base_atomics                                 0x400000 (1.0.0)
+                                                  cl_khr_global_int32_extended_atomics                             0x400000 (1.0.0)
+                                                  cl_khr_image2d_from_buffer                                       0x400000 (1.0.0)
+                                                  cl_khr_local_int32_base_atomics                                  0x400000 (1.0.0)
+                                                  cl_khr_local_int32_extended_atomics                              0x400000 (1.0.0)
+                                                  cl_khr_mipmap_image                                              0x400000 (1.0.0)
+                                                  cl_khr_srgb_image_writes                                         0x400000 (1.0.0)
+                                                  cl_khr_subgroups                                                 0x400000 (1.0.0)
+                                                  cl_qcom_accelerated_image_ops                                    0x400008 (1.0.8)
+                                                  cl_qcom_compressed_image                                         0x400003 (1.0.3)
+                                                  cl_qcom_compressed_yuv_image_read                                0x400005 (1.0.5)
+                                                  cl_qcom_create_buffer_from_image                                 0x400007 (1.0.7)
+                                                  cl_qcom_dot_product8                                             0x401001 (1.1.1)
+                                                  cl_qcom_ext_host_ptr                                             0x400005 (1.0.5)
+                                                  cl_qcom_ext_host_ptr_iocoherent                                  0x400004 (1.0.4)
+                                                  cl_qcom_extended_query_image_info                                0x400000 (1.0.0)
+                                                  cl_qcom_extract_image_plane                                      0x400005 (1.0.5)
+                                                  cl_qcom_dmabuf_host_ptr                                          0x400000 (1.0.0)
+                                                  cl_qcom_other_image                                              0x400006 (1.0.6)
+                                                  cl_qcom_perf_hint                                                0x400004 (1.0.4)
+                                                  cl_qcom_priority_hint                                            0x400005 (1.0.5)
+                                                  cl_qcom_protected_context                                        0x400005 (1.0.5)
+                                                  cl_qcom_recordable_queues                                        0x400001 (1.0.1)
+                                                  cl_qcom_reqd_sub_group_size                                      0x400001 (1.0.1)
+                                                  cl_qcom_subgroup_shuffle                                         0x400006 (1.0.6)
+                                                  cl_qcom_vector_image_ops                                         0x400009 (1.0.9)
+  Platform Numeric Version                        0xc00000 (3.0.0)
+  Platform Extensions function suffix             QCOM
+  Platform Host timer resolution                  0ns
+
+  Platform Name                                   QUALCOMM Snapdragon(TM)
+Number of devices                                 1
+  Device Name                                     QUALCOMM Adreno(TM) 643
+  Device Vendor                                   QUALCOMM
+  Device Vendor ID                                0x5143
+  Device Version                                  OpenCL 3.0 Adreno(TM) 643
+  Device Numeric Version                          0xc00000 (3.0.0)
+  Driver Version                                  OpenCL 3.0 QUALCOMM build: 0855.3 Compiler E031.50.31.01
+  Device OpenCL C Version                         OpenCL C 3.0 Adreno(TM) 643
+  Device OpenCL C all versions                    OpenCL C                                                         0xc00000 (3.0.0)
+                                                  OpenCL C                                                         0x800000 (2.0.0)
+                                                  OpenCL C                                                         0x402000 (1.2.0)
+                                                  OpenCL C                                                         0x401000 (1.1.0)
+                                                  OpenCL C                                                         0x400000 (1.0.0)
+  Device OpenCL C features                        __opencl_c_3d_image_writes                                       0xc00000 (3.0.0)
+                                                  __opencl_c_atomic_order_acq_rel                                  0xc00000 (3.0.0)
+                                                  __opencl_c_atomic_order_seq_cst                                  0xc00000 (3.0.0)
+                                                  __opencl_c_atomic_scope_device                                   0xc00000 (3.0.0)
+                                                  __opencl_c_atomic_scope_all_devices                              0xc00000 (3.0.0)
+                                                  __opencl_c_device_enqueue                                        0xc00000 (3.0.0)
+                                                  __opencl_c_generic_address_space                                 0xc00000 (3.0.0)
+                                                  __opencl_c_images                                                0xc00000 (3.0.0)
+                                                  __opencl_c_int64                                                 0xc00000 (3.0.0)
+                                                  __opencl_c_pipes                                                 0xc00000 (3.0.0)
+                                                  __opencl_c_program_scope_global_variables                        0xc00000 (3.0.0)
+                                                  __opencl_c_read_write_images                                     0xc00000 (3.0.0)
+                                                  __opencl_c_subgroups                                             0xc00000 (3.0.0)
+                                                  __opencl_c_work_group_collective_functions                       0xc00000 (3.0.0)
+  Latest conformance test passed                  v2024-05-29-01
+  Device Type                                     GPU
+  Device Profile                                  FULL_PROFILE
+  Device Available                                Yes
+  Compiler Available                              Yes
+  Linker Available                                Yes
+  Max compute units                               2
+  Max clock frequency                             1MHz
+  Device Partition                                (core)
+    Max number of sub-devices                     1
+    Supported partition types                     None
+    Supported affinity domains                    (n/a)
+  Max work item dimensions                        3
+  Max work item sizes                             1024x1024x1024
+  Max work group size                             1024
+  Preferred work group size multiple (device)     64
+  Preferred work group size multiple (kernel)     128
+  Max sub-groups per work group                   16
+  Preferred / native vector sizes
+    char                                                 1 / 1
+    short                                                1 / 1
+    int                                                  1 / 1
+    long                                                 1 / 0
+    half                                                 1 / 1        (cl_khr_fp16)
+    float                                                1 / 1
+    double                                               0 / 0        (n/a)
+  Half-precision Floating-point support           (cl_khr_fp16)
+    Denormals                                     No
+    Infinity and NANs                             Yes
+    Round to nearest                              Yes
+    Round to zero                                 No
+    Round to infinity                             Yes
+    IEEE754-2008 fused multiply-add               No
+    Support is emulated in software               No
+  Single-precision Floating-point support         (core)
+    Denormals                                     No
+    Infinity and NANs                             Yes
+    Round to nearest                              Yes
+    Round to zero                                 No
+    Round to infinity                             Yes
+    IEEE754-2008 fused multiply-add               No
+    Support is emulated in software               No
+    Correctly-rounded divide and sqrt operations  No
+  Double-precision Floating-point support         (n/a)
+  Address bits                                    64, Little-Endian
+  Global memory size                              2775572480 (2.585GiB)
+  Error Correction support                        No
+  Max memory allocation                           693893120 (661.7MiB)
+  Unified memory for Host and Device              Yes
+  Shared Virtual Memory (SVM) capabilities        (core)
+    Coarse-grained buffer sharing                 Yes
+    Fine-grained buffer sharing                   Yes
+    Fine-grained system sharing                   No
+    Atomics                                       Yes
+  Minimum alignment for any data type             128 bytes
+  Alignment of base address                       1024 bits (128 bytes)
+  Page size (QCOM)                                4096 bytes
+  External memory padding (QCOM)                  0 bytes
+  Preferred alignment for atomics
+    SVM                                           128 bytes
+    Global                                        0 bytes
+    Local                                         0 bytes
+  Atomic memory capabilities                      relaxed, acquire/release, sequentially-consistent, work-item scope, work-group scope, device scope, all-devices scope
+  Atomic fence capabilities                       relaxed, acquire/release, sequentially-consistent, work-item scope, work-group scope, device scope, all-devices scope
+  Max size for global variable                    65536 (64KiB)
+  Preferred total size of global vars             1048576 (1024KiB)
+  Global Memory cache type                        Read/Write
+  Global Memory cache size                        262144 (256KiB)
+  Global Memory cache line size                   64 bytes
+  Image support                                   Yes
+    Max number of samplers per kernel             16
+    Max size for 1D images from buffer            134217728 pixels
+    Max 1D or 2D image array size                 2048 images
+    Base address alignment for 2D image buffers   64 bytes
+    Pitch alignment for 2D image buffers          64 pixels
+    Max 2D image size                             16384x16384 pixels
+    Max 3D image size                             16384x16384x2048 pixels
+    Max number of read image args                 128
+    Max number of write image args                64
+    Max number of read/write image args           64
+  Pipe support                                    Yes
+  Max number of pipe args                         16
+  Max active pipe reservations                    4096
+  Max pipe packet size                            1024
+  Local memory type                               Local
+  Local memory size                               32768 (32KiB)
+  Max number of constant args                     8
+  Max constant buffer size                        65536 (64KiB)
+  Generic address space support                   Yes
+  Max size of kernel argument                     1024
+  Queue properties (on host)
+    Out-of-order execution                        Yes
+    Profiling                                     Yes
+  Device enqueue capabilities                     supported
+  Queue properties (on device)
+    Out-of-order execution                        Yes
+    Profiling                                     Yes
+    Preferred size                                655376 (640KiB)
+    Max size                                      655376 (640KiB)
+  Max queues on device                            1
+  Max events on device                            1024
+  Prefer user sync for interop                    No
+  Profiling timer resolution                      1000ns
+  Execution capabilities
+    Run OpenCL kernels                            Yes
+    Run native kernels                            No
+    Non-uniform work-groups                       Yes
+    Work-group collective functions               Yes
+    Sub-group independent forward progress        Yes
+    IL version                                    (n/a)
+    ILs with version                              (n/a)
+  printf() buffer size                            1048576 (1024KiB)
+  Built-in kernels                                (n/a)
+  Built-in kernels with version                   (n/a)
+  Device Extensions                               cl_img_egl_image cl_khr_3d_image_writes cl_khr_byte_addressable_store cl_khr_depth_images cl_khr_egl_event cl_khr_egl_image cl_khr_fp16 cl_khr_gl_sharing cl_khr_global_int32_base_atomics cl_khr_global_int32_extended_atomics cl_khr_image2d_from_buffer cl_khr_local_int32_base_atomics cl_khr_local_int32_extended_atomics cl_khr_mipmap_image cl_khr_srgb_image_writes cl_khr_subgroups cl_qcom_accelerated_image_ops cl_qcom_compressed_image cl_qcom_compressed_yuv_image_read cl_qcom_create_buffer_from_image cl_qcom_dot_product8 cl_qcom_ext_host_ptr cl_qcom_ext_host_ptr_iocoherent cl_qcom_extended_query_image_info cl_qcom_extract_image_plane cl_qcom_dmabuf_host_ptr cl_qcom_other_image cl_qcom_perf_hint cl_qcom_priority_hint cl_qcom_protected_context cl_qcom_recordable_queues cl_qcom_reqd_sub_group_size cl_qcom_subgroup_shuffle cl_qcom_vector_image_ops
+  Device Extensions with Version                  cl_img_egl_image                                                 0x400000 (1.0.0)
+                                                  cl_khr_3d_image_writes                                           0x400000 (1.0.0)
+                                                  cl_khr_byte_addressable_store                                    0x400000 (1.0.0)
+                                                  cl_khr_depth_images                                              0x400000 (1.0.0)
+                                                  cl_khr_egl_event                                                 0x400000 (1.0.0)
+                                                  cl_khr_egl_image                                                 0x400000 (1.0.0)
+                                                  cl_khr_fp16                                                      0x400000 (1.0.0)
+                                                  cl_khr_gl_sharing                                                0x400000 (1.0.0)
+                                                  cl_khr_global_int32_base_atomics                                 0x400000 (1.0.0)
+                                                  cl_khr_global_int32_extended_atomics                             0x400000 (1.0.0)
+                                                  cl_khr_image2d_from_buffer                                       0x400000 (1.0.0)
+                                                  cl_khr_local_int32_base_atomics                                  0x400000 (1.0.0)
+                                                  cl_khr_local_int32_extended_atomics                              0x400000 (1.0.0)
+                                                  cl_khr_mipmap_image                                              0x400000 (1.0.0)
+                                                  cl_khr_srgb_image_writes                                         0x400000 (1.0.0)
+                                                  cl_khr_subgroups                                                 0x400000 (1.0.0)
+                                                  cl_qcom_accelerated_image_ops                                    0x400008 (1.0.8)
+                                                  cl_qcom_compressed_image                                         0x400003 (1.0.3)
+                                                  cl_qcom_compressed_yuv_image_read                                0x400005 (1.0.5)
+                                                  cl_qcom_create_buffer_from_image                                 0x400007 (1.0.7)
+                                                  cl_qcom_dot_product8                                             0x401001 (1.1.1)
+                                                  cl_qcom_ext_host_ptr                                             0x400005 (1.0.5)
+                                                  cl_qcom_ext_host_ptr_iocoherent                                  0x400004 (1.0.4)
+                                                  cl_qcom_extended_query_image_info                                0x400000 (1.0.0)
+                                                  cl_qcom_extract_image_plane                                      0x400005 (1.0.5)
+                                                  cl_qcom_dmabuf_host_ptr                                          0x400000 (1.0.0)
+                                                  cl_qcom_other_image                                              0x400006 (1.0.6)
+                                                  cl_qcom_perf_hint                                                0x400004 (1.0.4)
+                                                  cl_qcom_priority_hint                                            0x400005 (1.0.5)
+                                                  cl_qcom_protected_context                                        0x400005 (1.0.5)
+                                                  cl_qcom_recordable_queues                                        0x400001 (1.0.1)
+                                                  cl_qcom_reqd_sub_group_size                                      0x400001 (1.0.1)
+                                                  cl_qcom_subgroup_shuffle                                         0x400006 (1.0.6)
+                                                  cl_qcom_vector_image_ops                                         0x400009 (1.0.9)
+
+NULL platform behavior
+  clGetPlatformInfo(NULL, CL_PLATFORM_NAME, ...)  No platform
+  clGetDeviceIDs(NULL, CL_DEVICE_TYPE_ALL, ...)   No platform
+  clCreateContext(NULL, ...) [default]            No platform
+  clCreateContext(NULL, ...) [other]              Success [QCOM]
+  clCreateContextFromType(NULL, CL_DEVICE_TYPE_DEFAULT)  Success (1)
+    Platform Name                                 QUALCOMM Snapdragon(TM)
+    Device Name                                   QUALCOMM Adreno(TM) 643
+  clCreateContextFromType(NULL, CL_DEVICE_TYPE_CPU)  No devices found in platform
+  clCreateContextFromType(NULL, CL_DEVICE_TYPE_GPU)  Success (1)
+    Platform Name                                 QUALCOMM Snapdragon(TM)
+    Device Name                                   QUALCOMM Adreno(TM) 643
+  clCreateContextFromType(NULL, CL_DEVICE_TYPE_ACCELERATOR)  No devices found in platform
+  clCreateContextFromType(NULL, CL_DEVICE_TYPE_CUSTOM)  No devices found in platform
+  clCreateContextFromType(NULL, CL_DEVICE_TYPE_ALL)  Success (1)
+    Platform Name                                 QUALCOMM Snapdragon(TM)
+    Device Name                                   QUALCOMM Adreno(TM) 643
+
+ICD loader properties
+  ICD loader Name                                 Khronos OpenCL ICD Loader
+  ICD loader Vendor                               Khronos Group
+  ICD loader Version                              OPENCL_ICD_LOADER_VERSION_MAJOR.OPENCL_ICD_LOADER_VERSION_MINOR.OPENCL_ICD_LOADER_VERSION_REV
+  ICD loader Profile                              OpenCL 3.0
+ubuntu@ubuntu:~$
