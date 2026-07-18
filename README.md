@@ -51,14 +51,14 @@ adb shell
 
 On images using NetworkManager instead:
 ```bash
-nmcli device wifi connect "YourSSID" password "YourWiFiPassword"
+nmcli device wifi connect --ask "YourSSID" password "YourWiFiPassword"
 ```
 
 ### Find the board's IP address
 ```bash
 ip addr show wlan0    # or eth0 for Ethernet
 ```
-Note the `inet` address, e.g. `192.168.1.42`. (Tip: reserve this IP in your
+Note the `inet` address, e.g. `192.168.1.32`. (Tip: reserve this IP in your
 router's DHCP settings so it doesn't change.)
 
 ---
@@ -69,7 +69,7 @@ Most Qualcomm Linux images ship with an SSH server (openssh or dropbear)
 already running. Test from your host PC:
 
 ```bash
-ssh ubuntu@192.168.1.42
+ssh ubuntu@192.168.1.32
 ```
 
 If SSH isn't running, start it from the adb shell:
@@ -99,7 +99,7 @@ Press Enter to accept the default location (`~/.ssh/id_ed25519`).
 
 **Easiest way (if password SSH works):**
 ```bash
-ssh-copy-id ubuntu@192.168.1.42
+ssh-copy-id ubuntu@192.168.1.32
 ```
 
 **Manual way (via adb, if SSH password login is disabled):**
@@ -114,7 +114,7 @@ adb shell "chmod 600 /home/root/.ssh/authorized_keys"
 
 ### 5.3 Test key-based login
 ```bash
-ssh root@192.168.1.42
+ssh root@192.168.1.32
 ```
 You should log in without being asked for a password.
 
@@ -122,7 +122,7 @@ You should log in without being asked for a password.
 Append to `~/.ssh/config`:
 ```
 Host rb3
-    HostName 192.168.1.42
+    HostName 192.168.1.32
     User ubuntu
     IdentityFile ~/.ssh/id_ed25519
 ```
